@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahifa — Biz haqimizda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo"><span class="dot"></span>Sahifa</a>
+      <nav class="nav">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="aloqa.html" class="active">Biz haqimizda</a>
+        <a href="katalog.html" class="btn btn-primary" id="savat">Savat (0)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section about">
+      <div class="container">
+        <div>
+          <h2>Biz haqimizda</h2>
+          <p>Sahifa 2015-yilda kichik kitob rastasidan boshlangan. Bugun bizda 5 000 dan ortiq kitob, o'qish klubi va bolalar burchagi bor.</p>
+          <p>Maqsadimiz oddiy: har bir oilada kitob javoni bo'lsin.</p>
+        </div>
+        <div class="rasm">RASM<br>do'kon ichi, o'qish burchagi</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="container">
+        <div class="stat"><b>5 000+</b><span>kitob</span></div>
+        <div class="stat"><b>2015</b><span>yildan beri ishlaymiz</span></div>
+        <div class="stat"><b>1 kun</b><span>ichida yetkazib berish</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact">
+        <form class="form-box" id="forma">
+          <h2>Bizga yozing</h2>
+          <p class="section-sub">Kerakli kitob topilmadimi? Yozing — topib beramiz.</p>
+          <label for="ism">Ismingiz</label>
+          <input id="ism" type="text" placeholder="Masalan: Madina" required>
+          <label for="tel">Telefon</label>
+          <input id="tel" type="tel" placeholder="+998 __ ___ __ __" required>
+          <label for="xabar">Xabar</label>
+          <textarea id="xabar" placeholder="Qaysi kitob kerak?"></textarea>
+          <button type="submit" class="btn btn-primary">Yuborish</button>
+          <p class="form-ok" id="forma-ok">Rahmat! Tez orada siz bilan bog'lanamiz.</p>
+        </form>
+        <aside class="info">
+          <h3>Do'konimiz</h3>
+          <small>Manzil</small>
+          <p>Farg'ona sh., Mustaqillik ko'chasi, 5</p>
+          <small>Telefon</small>
+          <p>+998 90 000 00 00</p>
+          <small>Ish vaqti</small>
+          <p>Har kuni 09:00–21:00</p>
+          <div class="rasm">RASM<br>xarita</div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Sahifa</h4>
+          <p>Kitob do'koni va o'qish klubi · Farg'ona</p>
+        </div>
+        <div>
+          <h5>Aloqa</h5>
+          <p>Farg'ona sh., Mustaqillik ko'chasi, 5</p>
+          <p>+998 90 000 00 00</p>
+          <p>Har kuni 09:00–21:00</p>
+        </div>
+        <div>
+          <h5>Sahifalar</h5>
+          <a href="index.html">Bosh sahifa</a>
+          <a href="katalog.html">Katalog</a>
+          <a href="aloqa.html">Biz haqimizda</a>
+        </div>
+      </div>
+      <p class="copy">© 2026 Sahifa · o'quv loyihasi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

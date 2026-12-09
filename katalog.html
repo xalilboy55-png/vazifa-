@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahifa — Katalog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo"><span class="dot"></span>Sahifa</a>
+      <nav class="nav">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="katalog.html" class="active">Katalog</a>
+        <a href="aloqa.html">Biz haqimizda</a>
+        <a href="katalog.html" class="btn btn-primary" id="savat">Savat (0)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h2>Katalog</h2>
+      <p class="section-sub">Toifani tanlang yoki kitob nomini qidiring.</p>
+      <input type="search" class="search" id="qidiruv" placeholder="Kitob yoki muallif nomi...">
+      <div class="filters">
+        <button class="chip active" data-toifa="hammasi">Hammasi</button>
+        <button class="chip" data-toifa="badiiy">Badiiy</button>
+        <button class="chip" data-toifa="bolalar">Bolalar</button>
+        <button class="chip" data-toifa="ilmiy">Ilmiy</button>
+        <button class="chip" data-toifa="biznes">Biznes</button>
+      </div>
+      <div class="books" id="katalog"></div>
+      <p class="empty" id="bosh">Hech narsa topilmadi.</p>
+      <div class="pagination" id="pager"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Sahifa</h4>
+          <p>Kitob do'koni va o'qish klubi · Farg'ona</p>
+        </div>
+        <div>
+          <h5>Aloqa</h5>
+          <p>Farg'ona sh., Mustaqillik ko'chasi, 5</p>
+          <p>+998 90 000 00 00</p>
+          <p>Har kuni 09:00–21:00</p>
+        </div>
+        <div>
+          <h5>Sahifalar</h5>
+          <a href="index.html">Bosh sahifa</a>
+          <a href="katalog.html">Katalog</a>
+          <a href="aloqa.html">Biz haqimizda</a>
+        </div>
+      </div>
+      <p class="copy">© 2026 Sahifa · o'quv loyihasi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

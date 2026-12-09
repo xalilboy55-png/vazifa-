@@ -1,0 +1,191 @@
+/* Sahifa — umumiy uslub */
+:root {
+  --asosiy: #2F6B4F;
+  --toq: #1E2A23;
+  --och: #F5EFE4;
+  --matn: #1E2A23;
+  --kulrang: #66706A;
+  --chegara: #E4DCCD;
+  --oltin: #D9A93F;
+  --oq: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 18px;
+  color: var(--matn);
+  background: var(--oq);
+  line-height: 1.5;
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+.container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+h1 { font-size: 54px; font-weight: 700; line-height: 1.1; }
+h2 { font-size: 36px; font-weight: 700; line-height: 1.2; }
+
+/* Tugmalar */
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font: 600 15px "Inter", sans-serif;
+  cursor: pointer;
+  border: 1.5px solid var(--asosiy);
+  transition: background .2s, color .2s;
+}
+.btn-primary { background: var(--asosiy); color: var(--oq); }
+.btn-primary:hover { background: #245A41; }
+.btn-secondary { background: transparent; color: var(--asosiy); }
+.btn-secondary:hover { background: var(--asosiy); color: var(--oq); }
+.btn-white { background: var(--oq); color: var(--asosiy); border-color: var(--oq); }
+
+/* RASM joyi */
+.rasm {
+  background: var(--och);
+  border: 2px dashed var(--chegara);
+  border-radius: 16px;
+  display: flex; align-items: center; justify-content: center;
+  text-align: center;
+  color: var(--kulrang);
+  font-size: 12px;
+  overflow: hidden;
+}
+.rasm img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Header */
+.header { border-bottom: 1px solid var(--chegara); background: var(--oq); position: sticky; top: 0; z-index: 10; }
+.header .container { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; }
+.logo span.dot { width: 28px; height: 28px; border-radius: 50%; background: var(--asosiy); }
+.nav { display: flex; align-items: center; gap: 28px; font-size: 15px; }
+.nav a { color: var(--matn); }
+.nav a.active, .nav a:hover { color: var(--asosiy); font-weight: 600; }
+.nav .btn { padding: 9px 18px; color: var(--oq); font-weight: 600; }
+.nav .btn:hover { color: var(--oq); }
+
+/* Footer */
+.footer { background: var(--toq); color: var(--oq); padding: 44px 0 28px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 2fr 1fr; gap: 24px; }
+.footer h4 { font-size: 20px; margin-bottom: 8px; }
+.footer h5 { font-size: 13px; margin-bottom: 8px; }
+.footer p, .footer a { font-size: 13px; color: #C9CFCB; display: block; line-height: 1.9; }
+.footer a:hover { color: var(--oq); }
+.footer .copy { margin-top: 40px; font-size: 11px; color: #8A938D; }
+
+/* Kitob kartochkasi */
+.books { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.card {
+  border: 1px solid var(--chegara);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--oq);
+  transition: transform .2s, box-shadow .2s;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(30,42,35,.08); }
+.card .rasm { border-radius: 0; border: none; border-bottom: 1px dashed var(--chegara); height: 230px; }
+.card-body { padding: 16px; }
+.card-title { font-size: 16px; font-weight: 600; }
+.card-author { font-size: 12px; color: var(--kulrang); margin-bottom: 12px; }
+.card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.price { color: var(--asosiy); font-weight: 700; font-size: 15px; white-space: nowrap; }
+.card .btn { padding: 8px 16px; font-size: 13px; }
+.card .btn.added { background: var(--asosiy); color: var(--oq); }
+
+/* Bo'limlar */
+.section { padding: 64px 0; }
+.section-sub { color: var(--kulrang); font-size: 15px; margin: 4px 0 28px; }
+
+/* Hero */
+.hero { background: var(--och); padding: 64px 0; }
+.hero .container { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.eyebrow { color: var(--asosiy); font-size: 12px; font-weight: 600; margin-bottom: 14px; }
+.hero p { color: var(--kulrang); margin: 18px 0 26px; max-width: 460px; }
+.hero .rasm { background: var(--oq); height: 340px; }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* Chegirma banner */
+.banner {
+  background: var(--asosiy); color: var(--oq);
+  border-radius: 16px; padding: 36px 44px;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+}
+.banner h3 { font-size: 28px; }
+.banner p { font-size: 14px; opacity: .85; }
+
+/* Afzalliklar */
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.feature { border: 1px solid var(--chegara); border-radius: 12px; padding: 22px; }
+.badge {
+  display: inline-block; background: #E3EDE7; color: var(--asosiy);
+  font-size: 13px; font-weight: 700; padding: 6px 9px; border-radius: 6px; margin-bottom: 14px;
+}
+.feature h4 { font-size: 18px; margin-bottom: 6px; }
+.feature p { font-size: 13px; color: var(--kulrang); }
+
+/* Katalog */
+.search {
+  width: 100%; padding: 14px 18px; font: 14px "Inter", sans-serif;
+  border: 1px solid var(--chegara); border-radius: 10px; margin-bottom: 22px; outline: none;
+}
+.search:focus { border-color: var(--asosiy); }
+.filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
+.chip {
+  border: 1px solid var(--chegara); background: var(--oq); color: var(--matn);
+  padding: 7px 18px; border-radius: 999px; font: 500 13px "Inter", sans-serif; cursor: pointer;
+}
+.chip.active { background: var(--asosiy); border-color: var(--asosiy); color: var(--oq); }
+.empty { color: var(--kulrang); padding: 40px 0; display: none; }
+.pagination { display: flex; gap: 10px; margin-top: 32px; }
+.pagination button {
+  min-width: 36px; height: 36px; padding: 0 14px; border-radius: 999px;
+  border: 1px solid var(--chegara); background: var(--oq); font: 500 13px "Inter", sans-serif; cursor: pointer;
+}
+.pagination button.active { background: var(--asosiy); color: var(--oq); border-color: var(--asosiy); }
+
+/* Biz haqimizda */
+.about .container { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.about p { color: var(--kulrang); margin-top: 16px; }
+.about .rasm { height: 380px; }
+.stats { background: var(--toq); color: var(--oq); padding: 56px 0; }
+.stats .container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.stat b { display: block; font-size: 40px; color: var(--oltin); }
+.stat span { font-size: 13px; color: #C9CFCB; }
+
+.contact { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; align-items: start; }
+.form-box { border: 1px solid var(--chegara); border-radius: 16px; padding: 32px; }
+.form-box h2 { font-size: 28px; }
+.form-box .section-sub { margin-bottom: 20px; }
+label { display: block; font-size: 13px; font-weight: 600; margin: 14px 0 6px; }
+input, textarea {
+  width: 100%; padding: 12px 14px; font: 14px "Inter", sans-serif;
+  border: 1px solid var(--chegara); border-radius: 8px; outline: none; color: var(--matn);
+}
+input:focus, textarea:focus { border-color: var(--asosiy); }
+textarea { min-height: 96px; resize: vertical; }
+.form-box .btn { margin-top: 18px; }
+.form-ok { color: var(--asosiy); font-size: 14px; margin-top: 12px; display: none; }
+.info { background: var(--och); border-radius: 16px; padding: 28px; }
+.info h3 { font-size: 20px; margin-bottom: 12px; }
+.info small { display: block; color: var(--asosiy); font-size: 11px; font-weight: 600; margin-top: 12px; }
+.info p { font-size: 15px; }
+.info .rasm { height: 160px; margin-top: 20px; background: var(--oq); }
+
+/* Moslashuvchanlik */
+@media (max-width: 900px) {
+  .books { grid-template-columns: repeat(2, 1fr); }
+  .hero .container, .about .container, .contact { grid-template-columns: 1fr; }
+  h1 { font-size: 40px; }
+  h2 { font-size: 30px; }
+}
+@media (max-width: 640px) {
+  .nav a:not(.btn) { display: none; }
+  .features, .stats .container, .footer-grid { grid-template-columns: 1fr; }
+  .banner { flex-direction: column; align-items: flex-start; padding: 28px; }
+  .books { grid-template-columns: 1fr; }
+  h1 { font-size: 34px; }
+}
